@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Junior Solidity Smart Contract Developer recruitment assessment practice portal.">
+  <meta name="theme-color" content="#101827">
+  <title>Solidity Developer Assessment | Candidate Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Assessment portal home">
+      <span class="brand-mark">S<span>.</span></span>
+      <span><strong>BLOCK<span class="brand-light">HIRE</span></strong><small>TECHNICAL ASSESSMENT PORTAL</small></span>
+    </a>
+    <div class="top-meta"><span class="secure-dot"></span> Candidate assessment <span class="top-divider"></span><span id="timer" class="timer">03:30:00</span></div>
+  </header>
+
+  <main class="shell">
+    <section id="welcome" class="welcome panel">
+      <div class="eyebrow">ENGINEERING · RECRUITMENT SIMULATION</div>
+      <h1>Solidity Smart Contract<br><span>Developer Assessment</span></h1>
+      <p class="lead">A three-stage technical evaluation designed to simulate a junior smart contract developer hiring process.</p>
+      <div class="stats-grid">
+        <div class="stat"><strong>25</strong><span>HR questions</span></div>
+        <div class="stat"><strong>50</strong><span>Technical MCQs</span></div>
+        <div class="stat"><strong>5</strong><span>Practical tasks</span></div>
+        <div class="stat"><strong>100</strong><span>Total points</span></div>
+      </div>
+      <div class="notice"><strong>Practice assessment notice</strong><p>This is an independent recruitment-style practice simulation, not an assessment issued by a real company. Your answers stay in this browser. Nothing is submitted to a server.</p></div>
+      <form id="candidate-form" class="candidate-form">
+        <h2>Candidate information</h2>
+        <div class="form-grid">
+          <label>Full name<input id="candidate-name" name="name" placeholder="Enter your name" required></label>
+          <label>Email address <span class="optional">(optional)</span><input id="candidate-email" name="email" type="email" placeholder="you@example.com"></label>
+          <label>Assessment date<input id="candidate-date" name="date" type="date"></label>
+          <label>Target role<input value="Junior Solidity Smart Contract Developer" disabled></label>
+        </div>
+        <div class="instructions">
+          <h3>Before you begin</h3>
+          <ul>
+            <li>Suggested time limit: <strong>3 hours 30 minutes</strong>.</li>
+            <li>Complete all three sections. You can move between sections at any time.</li>
+            <li>For MCQs, select one answer per question. For written tasks, explain your reasoning and show code where requested.</li>
+            <li>Your progress is saved automatically in this browser on this device.</li>
+            <li>When finished, download your answer file and upload it in your ChatGPT conversation for review.</li>
+          </ul>
+        </div>
+        <label class="agree"><input type="checkbox" id="agree" required> I understand this is a practice assessment and my answers are stored locally in this browser.</label>
+        <button class="btn btn-primary btn-large" type="submit">Start assessment <span>→</span></button>
+      </form>
+    </section>
+
+    <section id="assessment" class="hidden">
+      <div class="candidate-strip panel">
+        <div><span class="muted-label">CANDIDATE</span><strong id="candidate-display">Candidate</strong></div>
+        <div><span class="muted-label">ROLE</span><strong>Junior Solidity Developer</strong></div>
+        <div><span class="muted-label">PROGRESS</span><strong id="progress-label">0 / 80 answered</strong></div>
+      </div>
+      <div class="progress-track"><div id="progress-bar"></div></div>
+      <nav class="section-nav" aria-label="Assessment sections">
+        <button class="nav-tab active" data-section="hr"><span>01</span> HR round <b>25</b></button>
+        <button class="nav-tab" data-section="mcq"><span>02</span> Technical MCQs <b>50</b></button>
+        <button class="nav-tab" data-section="practical"><span>03</span> Practical round <b>5</b></button>
+      </nav>
+      <section class="section-heading panel">
+        <div><div class="eyebrow" id="section-kicker">ROUND 01 · INTRODUCTION & BEHAVIOURAL</div><h2 id="section-title">HR / Introduction Round</h2><p id="section-description">Tell us about your background, motivation, and how you approach engineering work.</p></div>
+        <div class="section-score" id="section-count">25 QUESTIONS</div>
+      </section>
+      <div id="question-container"></div>
+      <div class="bottom-nav">
+        <button id="previous-section" class="btn btn-secondary">← Previous section</button>
+        <span id="save-status" class="save-status">✓ Saved locally</span>
+        <button id="next-section" class="btn btn-primary">Next section →</button>
+      </div>
+      <section class="submit-panel panel">
+        <div><h3>Ready to finish?</h3><p>Download your answers as a JSON file. Share that file in your ChatGPT conversation so your responses can be reviewed and scored.</p></div>
+        <button id="download-btn" class="btn btn-primary">Download answer file ↓</button>
+      </section>
+    </section>
+  </main>
+  <footer><span>BLOCKHIRE · PRACTICE ASSESSMENT</span><span>Independent learning simulation · No affiliation with an employer</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
