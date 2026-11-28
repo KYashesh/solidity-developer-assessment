@@ -14,7 +14,7 @@ https://KYashesh.github.io/solidity-developer-assessment/
 - **Round 2 — Technical MCQs:** 50 questions covering Solidity, EVM, security, Foundry, ERC standards, DeFi, proxies, oracles, and CCIP.
 - **Round 3 — Practical:** 5 code review, implementation, testing, architecture, and debugging tasks.
 
-Suggested duration: 3 hours 30 minutes.
+Suggested duration: 1 hour.
 
 ## Run locally
 
